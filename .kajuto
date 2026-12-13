@@ -1,0 +1,42 @@
+{
+  "decision" : {
+    "decided_at" : "2026-11-10T06:50:40Z",
+    "reason" : "Decided by you",
+    "retired_before" : false,
+    "review_at" : "2027-02-08T06:50:40Z",
+    "source" : "user",
+    "verdict" : "park"
+  },
+  "git" : {
+    "github_url" : "https:\/\/github.com\/moinsen-dev\/firepack",
+    "has_uncommitted_changes" : false,
+    "is_repo" : true
+  },
+  "project_path" : "\/Users\/udi\/work\/moinsen\/opensource\/firepack",
+  "pumuckl_version" : 1,
+  "report" : {
+    "accent" : "#E8590C",
+    "ai_note" : "firepack ist mit 62 Tests, Doku, Roadmap und Custom Domain schon weit gediehen, es fehlt vor allem der letzte Schliff bis zur Veröffentlichung.",
+    "ai_suggestion" : "Zuerst auffrischen: lokal prüfen, ob firepack noch baut und die Tests laufen, dann alle Abhängigkeiten auf den aktuellen Stand bringen und die Tests wieder grün machen. Danach mit einem echten lokalen Lauf der Generatoren gegen eine Beispiel-Spec verifizieren.",
+    "effort_to_complete" : 50,
+    "impact" : 62,
+    "overall_gem_score" : 58,
+    "progress" : 70,
+    "re_entry_action" : "Projekt lokal auffrischen: Build und Tests ausführen, Abhängigkeiten aktualisieren und die Tests wieder grün machen.",
+    "re_entry_effort" : "~2h",
+    "re_entry_why" : "Das Projekt ruht seit 184 Tagen, und erst ein lauffähiger, aktueller Stand macht alle weiteren Schritte sicher.",
+    "recency" : 10,
+    "resumption_ease" : 45,
+    "vision" : "Eine YAML-Spec erzeugt die komplette Firestore-Datenschicht für Flutter-Apps, deterministisch und bei jedem Speichern neu."
+  },
+  "retired" : true,
+  "scoring" : {
+    "ai_note" : "firepack ist mit 62 Tests, Doku, Roadmap und Custom Domain schon weit gediehen, es fehlt vor allem der letzte Schliff bis zur Veröffentlichung.",
+    "ai_suggestion" : "Zuerst auffrischen: lokal prüfen, ob firepack noch baut und die Tests laufen, dann alle Abhängigkeiten auf den aktuellen Stand bringen und die Tests wieder grün machen. Danach mit einem echten lokalen Lauf der Generatoren gegen eine Beispiel-Spec verifizieren.",
+    "effort_to_complete" : 50,
+    "impact" : 62,
+    "overall_gem_score" : 58,
+    "progress" : 70,
+    "recency" : 10
+  }
+}
